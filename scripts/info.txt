@@ -1,0 +1,5 @@
+Lógica que no está asociada a una escena.
+
+Managers: GameManager, SpawnManager, etc (autoloads)
+Components: Health, Movement, Hitbox reutilizables
+Systems: Xp, level up, stats
