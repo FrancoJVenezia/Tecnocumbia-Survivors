@@ -1,4 +1,13 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1782773614
+::res://::1782784340
 icon.svg::CompressedTexture2D::5866689966468925063::1782773606::1782773614::1::::<><><>0<>0<>f1fed6573abab2c3fc8dfa741264ab28<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-::res://Scenes/::0
+::res://addons/::1782774105
+::res://assets/::1782774099
+::res://data/::1782774081
+::res://scenes/::1782774677
+main.tscn::PackedScene::6738104737152925216::1782774677::0::1::::<><><>0<>0<><>::
+::res://scripts/::1782774677
+info.txt::TextFile::-1::1782774677::0::1::::<><><>0<>0<><>::
+::res://scripts/components/::1782773987
+::res://scripts/managers/::1782773935
+::res://scripts/systems/::1782773947
